@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Plumier XXI: Mirador</title>
+  <title>Mirador XXI · Demo</title>
   <meta name="theme-color" content="#0066a4" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Mirador" />
-  <link rel="manifest" href='data:application/manifest+json,{"name":"Plumier XXI: Mirador","short_name":"Mirador","start_url":".","display":"standalone","background_color":"#f0f2f5","theme_color":"#0066a4","icons":[{"src":"data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 192 192%27%3E%3Crect width=%27192%27 height=%27192%27 rx=%2732%27 fill=%27%230066a4%27/%3E%3Ctext x=%2796%27 y=%27118%27 font-size=%2768%27 font-family=%27Arial,sans-serif%27 font-weight=%27bold%27 fill=%27white%27 text-anchor=%27middle%27%3EXXI%3C/text%3E%3C/svg%3E","sizes":"192x192","type":"image/svg+xml"}]}' />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="manifest" href='data:application/manifest+json,{"name":"Mirador XXI Demo","short_name":"Mirador Demo","start_url":".","display":"standalone","background_color":"#f0f2f5","theme_color":"#0066a4","icons":[{"src":"data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 192 192%27%3E%3Crect width=%27192%27 height=%27192%27 rx=%2732%27 fill=%27%230066a4%27/%3E%3Ctext x=%2796%27 y=%27118%27 font-size=%2768%27 font-family=%27Arial,sans-serif%27 font-weight=%27bold%27 fill=%27white%27 text-anchor=%27middle%27%3EXXI%3C/text%3E%3C/svg%3E","sizes":"192x192","type":"image/svg+xml"}]}' />
   <style>
     :root {
       --blue-header: #0074b7;
@@ -108,79 +109,8 @@
       opacity: 0.9;
     }
 
-    .login-tabs {
-      display: flex;
-      background: #eef3f7;
-      border-bottom: 1px solid #d4dde6;
-    }
-
-    .login-tab {
-      flex: 1;
-      padding: 11px 10px;
-      font-size: 13px;
-      font-weight: 600;
-      text-align: center;
-      color: #496174;
-      cursor: pointer;
-      border: none;
-      background: transparent;
-      border-bottom: 3px solid transparent;
-      transition: all 0.15s;
-    }
-
-    .login-tab.active {
-      background: #fff;
-      color: #0b5a84;
-      border-bottom-color: #0074b7;
-    }
-
     .login-body {
       padding: 22px;
-    }
-
-    .form-group {
-      margin-bottom: 15px;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: #2c3e50;
-      margin-bottom: 6px;
-    }
-
-    .input-wrap {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
-
-    .form-group input {
-      width: 100%;
-      padding: 10px 12px;
-      font-size: 14px;
-      border: 1px solid #c3cdd8;
-      border-radius: 4px;
-      outline: none;
-      transition: border-color 0.15s, box-shadow 0.15s;
-    }
-
-    .form-group input:focus {
-      border-color: #0074b7;
-      box-shadow: 0 0 0 3px rgba(0, 116, 183, 0.14);
-    }
-
-    .toggle-pass {
-      position: absolute;
-      right: 10px;
-      background: none;
-      border: none;
-      color: #5b6d7c;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      padding: 4px;
     }
 
     .btn-primary {
@@ -198,45 +128,6 @@
 
     .btn-primary:hover {
       background: #005b92;
-    }
-
-    .alt-login-btn {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: #f8fafc;
-      border: 1px solid #cfd8e3;
-      border-radius: 4px;
-      padding: 11px 14px;
-      font-size: 13.5px;
-      font-weight: 600;
-      color: #1f3b4d;
-      cursor: pointer;
-      margin-bottom: 10px;
-      transition: background 0.15s, border-color 0.15s;
-    }
-
-    .alt-login-btn:hover {
-      background: #eef4f9;
-      border-color: #9cb6cb;
-    }
-
-    .login-links {
-      margin-top: 14px;
-      display: flex;
-      justify-content: space-between;
-      font-size: 12px;
-    }
-
-    .login-links a {
-      color: #0066a4;
-      text-decoration: none;
-    }
-
-    .login-links a:hover {
-      text-decoration: underline;
     }
 
     .login-footer {
@@ -608,62 +499,36 @@
           <svg width="46" height="34" viewBox="0 0 60 44" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M8 32C18 10 42 8 52 28" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
             <path d="M14 36C24 18 40 16 48 34" stroke="#b9e2fb" stroke-width="2" stroke-linecap="round"/>
-            <text x="30" y="21" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold" font-family="Arial">plumier</text>
+            <text x="30" y="21" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold" font-family="Arial">demo</text>
             <text x="31" y="34" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold" font-family="Arial">XXI</text>
           </svg>
         </div>
         <span class="brand-title">Mirador</span>
       </div>
-      <div style="font-size:12px; opacity:0.9;">Región de Murcia</div>
+      <div style="font-size:12px; opacity:0.9;">Prototipo no oficial</div>
     </header>
 
     <main class="login-container">
       <div class="login-card">
         <div class="login-card-header">
-          <h1>Acceso a Mirador</h1>
-          <p>Consejería de Educación y Formación Profesional · Región de Murcia</p>
+          <h1>Mirador XXI · Demo interactiva</h1>
+          <p>Prototipo independiente; no es un servicio oficial.</p>
         </div>
-
-        <div class="login-tabs">
-          <button class="login-tab active" data-tab="nre" onclick="switchLoginTab('nre')">Acceso con NRE / NIF</button>
-          <button class="login-tab" data-tab="cert" onclick="switchLoginTab('cert')">Cert. Digital / Cl@ve / EDUID</button>
-        </div>
-
-        <div class="login-body" id="tab-nre">
-          <form onsubmit="handleLogin(event)">
-            <div class="form-group">
-              <label for="user-id">Usuario (NRE / NIF / NIE)</label>
-              <input type="text" id="user-id" value="1234567" placeholder="Introduce tu NRE o NIF" required />
-            </div>
-            <div class="form-group">
-              <label for="user-pass">Contraseña</label>
-              <div class="input-wrap">
-                <input type="password" id="user-pass" value="••••••••" placeholder="Introduce tu contraseña" required />
-                <button type="button" class="toggle-pass" onclick="togglePassword()">Mostrar</button>
-              </div>
-            </div>
-            <button type="submit" class="btn-primary">Entrar</button>
-          </form>
-          <div class="login-links">
-            <a href="#" onclick="event.preventDefault();">¿Has olvidado tu contraseña?</a>
-            <a href="#" onclick="event.preventDefault();">Ayuda de acceso</a>
+        <div class="login-body">
+          <div class="info-box">
+            <h3>Modo demostración</h3>
+            <p>Explora las secciones con datos inventados. Esta demo no solicita ni envía credenciales y no está conectada a Plumier XXI.</p>
+            <button type="button" class="btn-primary" onclick="enterPortal()">Abrir demo</button>
           </div>
-        </div>
-
-        <div class="login-body" id="tab-cert" style="display:none;">
-          <button class="alt-login-btn" onclick="enterPortal()">🔐 Acceder con Certificado Digital / DNIe</button>
-          <button class="alt-login-btn" onclick="enterPortal()">🏛️ Acceder con Cl@ve</button>
-          <button class="alt-login-btn" onclick="enterPortal()">🎓 Acceder con EDUID MurciaEduca</button>
           <p style="font-size:12px; color:#667; margin:12px 0 0; text-align:center;">
-            Identificación segura mediante la pasarela de la Región de Murcia.
+            No introduzcas aquí tu NRE, contraseña ni otros datos personales.
           </p>
         </div>
       </div>
     </main>
 
     <footer class="login-footer">
-      Los datos facilitados son meramente informativos y no vinculantes.<br />
-      Versión 4.26.11.4 ® Consejería de Educación y Formación Profesional. Región de Murcia
+      Prototipo no oficial. Datos ficticios, únicamente para demostración.
     </footer>
   </div>
 
@@ -679,7 +544,7 @@
             <svg width="46" height="34" viewBox="0 0 60 44" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M8 32C18 10 42 8 52 28" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
               <path d="M14 36C24 18 40 16 48 34" stroke="#b9e2fb" stroke-width="2" stroke-linecap="round"/>
-              <text x="30" y="21" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold" font-family="Arial">plumier</text>
+              <text x="30" y="21" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold" font-family="Arial">demo</text>
               <text x="31" y="34" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold" font-family="Arial">XXI</text>
             </svg>
           </div>
@@ -725,8 +590,8 @@
 
       <main class="main">
         <div class="enrollment-bar">
-          <span class="label">Seleccionar Matrícula</span>
-          <span class="value">2026/27 - 2º Administración de Sistemas Informáticos en Red - CPR FPE CESUR MURCIA AUDIOVI ...</span>
+          <span class="label">Demo · Matrícula de ejemplo</span>
+          <span class="value">Curso ficticio - Administración de Sistemas Informáticos en Red</span>
         </div>
 
         <div class="content-wrapper">
@@ -742,8 +607,7 @@
         </div>
 
         <footer class="portal-footer">
-          Los datos facilitados son meramente informativos y no vinculantes. Los datos válidos deberán ser proporcionados por los procedimientos habituales.<br />
-          Versión 4.26.11.4 ® Consejería de Educación y Formación Profesional. Región de Murcia
+          Prototipo no oficial con datos ficticios. No está conectado a Plumier XXI ni representa información académica real.
         </footer>
       </main>
     </div>
@@ -835,7 +699,7 @@
         crumb: "Área Académica >",
         title: "Matrícula",
         html: `<div class="info-grid">
-          <div class="info-box"><h3>Matrícula activa 2026/27</h3><p><strong>Ciclo:</strong> Administración de Sistemas Informáticos en Red</p><p><strong>Curso:</strong> 2º</p><p><strong>Turno:</strong> Mañana</p><p><strong>Centro:</strong> CPR FPE CESUR MURCIA AUDIOVISUAL</p></div>
+          <div class="info-box"><h3>Matrícula de ejemplo 2026/27</h3><p><strong>Ciclo:</strong> Administración de Sistemas Informáticos en Red</p><p><strong>Curso:</strong> 2º</p><p><strong>Turno:</strong> Mañana</p><p><strong>Centro:</strong> Centro educativo de ejemplo</p></div>
           <div class="info-box"><h3>Módulos matriculados</h3><p>7 módulos profesionales matriculados en modalidad presencial.</p></div>
         </div>`
       },
@@ -892,7 +756,7 @@
       centro: {
         crumb: "Área Académica >",
         title: "Centro",
-        html: `<div class="info-box"><h3>CPR FPE CESUR MURCIA AUDIOVISUAL</h3><p><strong>Localidad:</strong> Murcia</p><p><strong>Comunidad:</strong> Región de Murcia</p><p><strong>Enseñanza:</strong> Formación Profesional de Grado Superior</p></div>`
+        html: `<div class="info-box"><h3>Centro educativo de ejemplo</h3><p><strong>Localidad:</strong> Ciudad de ejemplo</p><p><strong>Comunidad:</strong> Comunidad de ejemplo</p><p><strong>Enseñanza:</strong> Formación Profesional de Grado Superior</p></div>`
       },
       profesores: {
         crumb: "Área Académica >",
@@ -909,8 +773,8 @@
         html: `<div class="table-scroll"><table class="grades-table">
           <thead><tr><th>Curso</th><th>Estudios</th><th>Centro</th><th>Estado</th></tr></thead>
           <tbody>
-            <tr><td>2026/27</td><td>2º ASIR</td><td>CPR FPE CESUR MURCIA AUDIOVISUAL</td><td>En curso</td></tr>
-            <tr><td>2025/26</td><td>1º ASIR</td><td>CPR FPE CESUR MURCIA AUDIOVISUAL</td><td>Promociona</td></tr>
+            <tr><td>2026/27</td><td>2º ASIR</td><td>Centro educativo de ejemplo</td><td>En curso</td></tr>
+            <tr><td>2025/26</td><td>1º ASIR</td><td>Centro educativo de ejemplo</td><td>Promociona</td></tr>
           </tbody></table></div>`
       },
       anotaciones: {
@@ -929,24 +793,6 @@
         html: `<div class="info-box"><h3>Ayuda de Mirador</h3><p>Para incidencias con tus calificaciones o matrícula, contacta con la secretaría de tu centro educativo.</p></div>`
       }
     };
-
-    function switchLoginTab(tab) {
-      document.querySelectorAll('.login-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
-      document.getElementById('tab-nre').style.display = tab === 'nre' ? 'block' : 'none';
-      document.getElementById('tab-cert').style.display = tab === 'cert' ? 'block' : 'none';
-    }
-
-    function togglePassword() {
-      const inp = document.getElementById('user-pass');
-      const btn = document.querySelector('.toggle-pass');
-      if (inp.type === 'password') { inp.type = 'text'; btn.textContent = 'Ocultar'; }
-      else { inp.type = 'password'; btn.textContent = 'Mostrar'; }
-    }
-
-    function handleLogin(e) {
-      e.preventDefault();
-      enterPortal();
-    }
 
     function enterPortal() {
       document.getElementById('login-view').style.display = 'none';
